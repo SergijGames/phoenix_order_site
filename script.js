@@ -22,3 +22,25 @@ const observer = new IntersectionObserver(entries => {
   });
 }, {rootMargin: '-35% 0px -55% 0px'});
 sections.forEach(section => observer.observe(section));
+
+const contactForm = document.querySelector('.contact-form');
+if (contactForm && window.location.protocol === 'file:') {
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const subject = String(formData.get('subject') || 'Повідомлення з сайту');
+    const message = String(formData.get('message') || '').trim();
+    const mailto = `mailto:phoenix.order59@gmail.com?subject=${encodeURIComponent(`Phoenix Order: ${subject}`)}&body=${encodeURIComponent(`Нікнейм: ${name}\nТема: ${subject}\n\n${message}`)}`;
+    const status = contactForm.querySelector('.form-status');
+    status.textContent = 'Лист підготовлено. Підтвердіть відправлення у поштовій програмі.';
+
+    const fallbackLink = document.createElement('a');
+    fallbackLink.href = mailto;
+    fallbackLink.textContent = ' Відкрити лист повторно.';
+    status.append(fallbackLink);
+
+    window.location.href = mailto;
+  });
+}

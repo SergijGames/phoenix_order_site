@@ -1,107 +1,41 @@
 <!DOCTYPE html>
-<html lang="uk">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080510">
-  <meta name="description" content="Phoenix Order — спільнота розробників, творців та ентузіастів.">
-  <title>Phoenix Order — Build. Develop. Create.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <div class="ambient"></div>
-  <header class="topbar">
-
-    <a class="brand" href="#home">
-      <img src="Фенікс_ Порядок вогню.png" alt="Phoenix Order">
-      <span>Phoenix <b>Order</b></span>
-    </a>
-
-    <button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a class="active" href="#home">⌂ <span>Головна</span></a>
-      <a href="#about">♟ <span>Про нас</span></a>
-      <a href="#join">◉ <span>Приєднатися</span></a>
-      <a href="#rules">▤ <span>Правила</span></a>
-      <a href="#contacts">✉ <span>Контакти</span></a>
-    </nav>
-    <a class="nav-join" href="https://discord.gg/C5uUQ9QAjY" target="_blank" rel="noopener">◉ <span>Приєднатися<br>до
-        Discord</span> →</a>
-  </header>
-
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> BUILD <b>•</b> DEVELOP <b>•</b> CREATE <i></i></div>
-        <div class="wordmark"><span>PHOENIX</span><strong>ORDER</strong></div>
-        <p class="intro">Спільнота розробників, творців та ентузіастів,<br class="desktop"> які прагнуть створювати щось
-          велике <em>разом.</em></p>
-        <div class="actions">
-          <a class="button primary" href="https://discord.gg/C5uUQ9QAjY" target="_blank" rel="noopener">◉
-            <span>Приєднатися<br>до нас</span> <b>→</b></a>
-          <a class="button secondary" href="#about">▶ <span>Дізнатися більше</span> <b>→</b></a>
-        </div>
-      </div>
-      <div class="hero-art"><img src="assets/phoenix-hero.jpg"
-          alt="Фенікс та засновники Phoenix Order — SergijGames і MikyTan"></div>
-    </section>
-
-    <section class="features" id="about">
-      <article class="feature">
-        <div class="feature-icon">🎮</div>
-        <div>
-          <h3>Розробка ігор</h3>
-          <p>Minecraft, Unreal Engine 5<br>та багато іншого</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-icon">👥</div>
-        <div>
-          <h3>Дружня спільнота</h3>
-          <p>Активні учасники<br>та командна робота</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-icon">🚀</div>
-        <div>
-          <h3>Творчість та розвиток</h3>
-          <p>Реалізуй свої ідеї<br>разом з нами</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-icon">★</div>
-        <div>
-          <h3>Підтримка</h3>
-          <p>Ми завжди поруч<br>і допоможемо</p>
-        </div>
-      </article>
-    </section>
-
-    <section class="join-section" id="join"><span></span>
-      <h2>ПРИЄДНУЙСЯ ДО PHOENIX ORDER</h2><span></span>
-      <div>♨</div>
-    </section>
-    <section class="extra" id="rules">
-      <h2>Правила спільноти</h2>
-      <p>Повага, командна робота та безпечне спілкування — основа Phoenix Order.</p><a
-        href="https://discord.gg/C5uUQ9QAjY" target="_blank" rel="noopener">Переглянути правила у Discord →</a>
-    </section>
-    <section class="extra contacts" id="contacts">
-      <h2>Стань частиною ордену</h2>
-      <p>Маєш ідеї, навички або бажання створювати щось разом? Приєднуйся до нашої спільноти.</p><a
-        class="button primary" href="https://discord.gg/C5uUQ9QAjY" target="_blank" rel="noopener">Приєднатися до
-        Discord →</a>
-    </section>
-  </main>
-  <footer>© 2026 Phoenix Order · SergijGames &amp; MikyTan</footer>
-  <script src="script.js"></script>
-</body>
-
-</html>
+<html lang="uk"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080510"><meta name="description" content="Phoenix Order — спільнота розробників, творців та ентузіастів.">
+<title>Phoenix Order — Build. Develop. Create.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Orbitron:wght@500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head><body class="home-page">
+<div class="ambient"></div>
+<header class="topbar site-header">
+<a class="brand" href="#home"><img src="Фенікс_ Порядок вогню.png" alt=""><span>Phoenix <b>Order</b></span></a>
+<button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+<nav class="nav" id="nav" aria-label="Основна навігація">
+<a class="nav-link active" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 8h-3v9h-5v-6h-4v6H5v-9H2z"/></svg><span>Головна</span></a>
+<a class="nav-link" href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a4 4 0 1 0-3.9-5A5.5 5.5 0 0 1 13 9a5.5 5.5 0 0 1-.7 2.7c.9.2 1.8.3 2.7.3ZM8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-3.3 0-7 1.7-7 4v2h14v-2c0-2.3-3.7-4-7-4Zm8 .1c2.4.7 4 2.1 4 3.9v2h3v-2c0-2-3.3-3.6-7-3.9Z"/></svg><span>Про нас</span></a>
+<a class="nav-link" href="join.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.3A18.7 18.7 0 0 0 15 3.8l-.6 1.2a17 17 0 0 0-4.8 0L9 3.8a18.7 18.7 0 0 0-4.7 1.5C1.3 9.7.5 14 .9 18.2a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.9-.9l.5-.4c3.7 1.7 7.7 1.7 11.3 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-4.9-.8-9.2-3.7-12.9ZM8.7 14.8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Zm6.6 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Z"/></svg><span>Приєднатися</span></a>
+<a class="nav-link" href="rules.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h13a2 2 0 0 1 2 2v17H6a3 3 0 0 1-3-3V4a2 2 0 0 1 2-2Zm1 15a1 1 0 0 0 0 2h12v-2Zm3-11v2h8V6Zm0 4v2h8v-2Z"/></svg><span>Правила</span></a>
+<a class="nav-link" href="contacts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.5l8 5.5 8-5.5V7l-8 5.5Z"/></svg><span>Контакти</span></a>
+<a class="nav-link" href="news.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3ZM5 6h14a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H5V6Zm2 2h4v4H7Zm6 0h4v2h-4Zm0 4h4v2h-4Zm-6 2h4v2H7Z"/></svg><span>Новини</span></a>
+</nav>
+<a class="nav-join" href="https://discord.gg/Vy56wsp3VP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.3A18.7 18.7 0 0 0 15 3.8l-.6 1.2a17 17 0 0 0-4.8 0L9 3.8a18.7 18.7 0 0 0-4.7 1.5C1.3 9.7.5 14 .9 18.2a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.9-.9l.5-.4c3.7 1.7 7.7 1.7 11.3 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-4.9-.8-9.2-3.7-12.9ZM8.7 14.8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Zm6.6 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Z"/></svg><span>Приєднатися<br>до Discord</span><b>→</b></a>
+</header>
+<main id="home">
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow"><i></i>BUILD <b>•</b> DEVELOP <b>•</b> CREATE<i></i></div>
+<div class="wordmark"><span>PHOENIX</span><strong>ORDER</strong></div>
+<p class="intro">Спільнота розробників, творців та ентузіастів,<br class="desktop"> які прагнуть створювати щось велике <em>разом.</em></p>
+<div class="actions">
+<a class="button primary" href="https://discord.gg/Vy56wsp3VP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.3A18.7 18.7 0 0 0 15 3.8l-.6 1.2a17 17 0 0 0-4.8 0L9 3.8a18.7 18.7 0 0 0-4.7 1.5C1.3 9.7.5 14 .9 18.2a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.9-.9l.5-.4c3.7 1.7 7.7 1.7 11.3 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-4.9-.8-9.2-3.7-12.9ZM8.7 14.8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Zm6.6 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Z"/></svg><span>Приєднатися<br>до нас</span><b>→</b></a>
+<a class="button secondary" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 15 9-15 9z"/></svg><span>Дізнатися більше</span><b>→</b></a>
+</div></div>
+<div class="hero-art"><img src="assets/phoenix-hero.jpg" alt="Фенікс та засновники Phoenix Order — SergijGames і MikyTan"></div>
+</section>
+<section class="features" id="about">
+<article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M7 6h10a5 5 0 0 1 4.8 3.7l1.1 4.4a3.1 3.1 0 0 1-5.1 3l-2.1-1.8H8.3l-2.1 1.8a3.1 3.1 0 0 1-5.1-3l1.1-4.4A5 5 0 0 1 7 6Zm1 2v2H6v2h2v2h2v-2h2v-2h-2V8Zm8.5 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm2.5 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/></svg></div><div><h3>Розробка ігор</h3><p>Minecraft, Unreal Engine 5<br>та багато іншого</p></div></article>
+<article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM9 13c-3.8 0-7 2-7 4.5V21h14v-3.5C16 15 12.8 13 9 13Zm7.4-.8c-.7 0-1.4.1-2 .3 2.2 1 3.6 2.8 3.6 5V21h4v-3.5c0-2.7-2.8-5.3-5.6-5.3Z"/></svg></div><div><h3>Дружня спільнота</h3><p>Активні учасники<br>та командна робота</p></div></article>
+<article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M14.5 3c2.3-1.2 5.1-1.7 7.5-1.5.2 2.4-.3 5.2-1.5 7.5l-5.3 5.3-5.5-5.5L14.5 3ZM17 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM8.4 9.5l4.1 4.1-3.1 3.1-2-2-3.8 1.1 1.1-3.8-2-2Zm-3.7 7.8 2 2L2 22l.9-4.7Z"/></svg></div><div><h3>Творчість та розвиток</h3><p>Реалізуй свої ідеї<br>разом з нами</p></div></article>
+<article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 7 1-5.1 4.9 1.2 7L12 18l-6.2 3.2 1.2-7L1.9 9.3l7-1Z"/></svg></div><div><h3>Підтримка</h3><p>Ми завжди поруч<br>і допоможемо</p></div></article>
+</section>
+<section class="join-section" id="join"><span></span><h2>ПРИЄДНУЙСЯ ДО PHOENIX ORDER</h2><span></span></section>
+</main><script src="script.js"></script></body></html>
